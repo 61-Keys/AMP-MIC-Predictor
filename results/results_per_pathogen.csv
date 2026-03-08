@@ -1,0 +1,17 @@
+Pathogen,N,MSE,Pearson,Spearman
+Acinetobacter baumannii,36,2.1527,0.2609,0.2365
+Bacillus megaterium,29,0.8941,0.7565,0.6885
+Bacillus subtilis,172,1.1289,0.5711,0.5659
+Enterococcus faecalis,34,1.6103,0.47,0.4661
+Enterococcus faecium,12,2.0009,0.4321,0.5035
+Escherichia coli,3829,0.3827,0.8692,0.7722
+Klebsiella pneumoniae,59,2.1061,0.3005,0.2591
+Listeria monocytogenes,32,2.2705,0.1131,0.1037
+Micrococcus luteus,90,1.7078,0.5114,0.5259
+Pseudomonas aeruginosa,237,1.8019,0.2985,0.2739
+Pseudomonas syringae,30,2.0873,0.1868,0.2658
+Salmonella enterica,132,1.5753,0.3869,0.3889
+Staphylococcus aureus,3669,0.3621,0.8661,0.7714
+Staphylococcus epidermidis,134,1.3133,0.4368,0.4294
+Streptococcus mutans,19,1.4048,0.5715,0.5281
+Streptococcus pyogenes,27,1.4285,0.5096,0.5582
